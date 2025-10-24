@@ -9,8 +9,9 @@ Serveix per:
 
 Quan fas un *fork*, tot el codi, les branques i l’historial de commits es dupliquen al teu espai. Teniu un exemple a baix.
 
-![Fork](./img/fork.png)
-<figure style="border: 2px solid #000000ff">
+
+<figure >
+<img style="border: 1px solid #000000ff;" src="./img/fork.png" >
   <figcaption style="text-align:right">Figura 1. Exemple de Fork.</figcaption>
 </figure>
 ---
@@ -28,8 +29,8 @@ Una PR inclou informació sobre:
 - Els comentaris o justificacions del desenvolupador.  
 - Les revisions dels col·laboradors abans de ser acceptada o rebutjada. A baix es pot trobar un exemple.
 
-![PR](./img/PR.png)
-<figure style="border: 2px solid #000000ff">
+<figure >
+<img style="border: 1px solid #000000ff;" src="./img/PR.png" >
   <figcaption style="text-align:right">Figura 2. Exemple de PullRequest.</figcaption>
 </figure>
 ---
@@ -46,8 +47,8 @@ Cada *issue* pot tenir:
 - Assignacions a col·laboradors.  
 - Comentaris i actualitzacions d’estat.
 
-![Issue](./img/issue.png)
-<figure style="border: 2px solid #000000ff">
+<figure>
+<img style="border: 1px solid #000000ff;" src="./img/issue.png" >
   <figcaption style="text-align:right">Figura 3. Exemple de Issue.</figcaption>
 </figure>
 ---
